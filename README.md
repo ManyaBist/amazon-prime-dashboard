@@ -4,6 +4,9 @@ Interactive Power BI dashboard analyzing 9,655 titles
 on Amazon Prime Video across genres, ratings, countries 
 and release years.
 
+## Dashboard Preview
+<img width="1105" height="646" alt="Screenshot 2026-05-12 101423" src="https://github.com/user-attachments/assets/f626b1e1-829f-4260-b366-b094134aa377" />
+
 ## Key Insights
 - Drama is the most popular genre with 986 titles
 - 80.82% of content are Movies vs 19.18% TV Shows
